@@ -1,0 +1,54 @@
+# WordPress .gitignore (Core & Essential Ignores, All Plugins/Themes)
+
+# Core Files
+wp-admin/
+wp-includes/
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+/core
+
+# Configuration
+wp-config.php
+
+# Content Directory (Selective)
+wp-content/*
+!wp-content/plugins/
+!wp-content/themes/
+!wp-content/languages/
+
+# Example Themes/Plugins
+wp-content/themes/twenty*/
+wp-content/plugins/hello.php
+
+# Logs and Cache
+*.log
+wp-content/cache/
+
+# System and IDE
+.DS_Store
+.idea/
+*.swp
+*~
+thumbs.db
+
+
+# Dependency Managers
+node_modules/
+package-lock.json
+composer.lock
+
+# SCSS source maps
+*.css.map
+# Ignore CSS source maps in all folders
+**/*.css.map
+
+# Ignore specified root files and folders
+/db/
+/script/
+@LongLink/
+.tmb/
+/info.php
+local-xdebuginfo.php
+test.php
